@@ -1,0 +1,8 @@
+boa_noite:
+  alias: Boa Noite
+  icon: mdi:weather-night
+  mode: single
+  sequence:
+    - action: fan.turn_off
+      target:
+        entity_id: fan.purificador_jantar
